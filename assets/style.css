@@ -1,0 +1,1022 @@
+/* assets/css/style.css */
+:root {
+  --accent: #2e7d32;
+  --muted: #666;
+  --dark-bg-color: #2a2a2a; /* Темний фон для всього сайту */
+  --dark-text-color: #e0e0e0; /* Світлий текст для темного режиму */
+  --dark-dropdown-bg: #333; /* Темний фон для випадаючого меню */
+  --dark-dropdown-item-bg: #444; /* Темніший фон для елементів меню */
+  --dark-dropdown-item-hover: #4caf50; /* Світло-зелений колір при наведенні на елементи меню */
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #222;
+  background: #f6f7f8;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 14px 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 56px;
+}
+
+.site-title h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.user-area a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.main-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.mini-search {
+  display: inline-block;
+  margin-left: auto;
+}
+
+.mini-search input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.mini-search button {
+  padding: 6px 8px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+.hero {
+  background: #fff;
+  padding: 30px 0;
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.blocks {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.block {
+  background: #fff;
+  padding: 18px;
+  border-radius: 6px;
+  flex: 1;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+a.disabled {
+  color: gray;
+  pointer-events: none;
+  text-decoration: none;
+}
+
+small.note {
+  color: #666;
+}
+
+.gen-form input, .gen-form select {
+  color: #000;
+}
+
+/* Стилі для profile.php */
+.profile-wrapper {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.profile-wrapper h2 {
+    font-size: 24px;
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 30px;
+}
+
+.profile-wrapper .form-group label {
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.profile-wrapper .form-control {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+.profile-wrapper .form-control[disabled] {
+    background-color: #e9ecef;
+}
+
+.profile-actions {
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Стилі для кнопок в профілі */
+.profile-actions .btn {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+/* Кнопка редагування */
+.profile-actions .btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+}
+
+.profile-actions .btn-primary:hover {
+  background-color: #45a049;
+}
+
+/* Кнопка видалення */
+.profile-actions .btn-danger {
+  background-color: #d9534f;
+  color: #fff;
+  border: 1px solid #d9534f;
+}
+
+
+.profile-actions .btn-danger:hover {
+  background-color: #c9302c;
+}
+
+/* Таблиця в темному режимі */
+/* Темна таблиця */
+/* Темний режим */
+body.dark-mode {
+  background-color: var(--dark-bg-color);
+  color: var(--dark-text-color);
+}
+
+/* Загальні стилі для таблиці в темному режимі */
+body.dark-mode table {
+  background-color: #333; /* Темний фон для таблиці */
+  color: #fff; /* Білий текст для таблиці */
+}
+
+body.dark-mode table th,
+body.dark-mode table td {
+  border-color: #444; /* Темна рамка для клітинок */
+  color: #fff; /* Білий текст для заголовків та клітинок */
+}
+
+/* Заголовки таблиці */
+body.dark-mode table th {
+  background-color: #444; /* Темний фон для заголовків */
+  color: #fff; /* Білий текст */
+}
+
+/* Рядки таблиці */
+body.dark-mode table td {
+  background-color: #333; /* Темний фон для рядків */
+  color: #fff; /* Білий текст */
+}
+
+/* Чергування кольорів для рядків таблиці */
+body.dark-mode table tr:nth-child(odd) td {
+  background-color: #3c3c3c; /* Світліший фон для непарних рядків */
+}
+
+/* Стилі для таблиці в світлому режимі */
+body:not(.dark-mode) table {
+  background-color: #fff; /* Білий фон для таблиці */
+  color: #222; /* Чорний текст */
+}
+
+body:not(.dark-mode) table th,
+body:not(.dark-mode) table td {
+  border-color: #ddd; /* Легші межі для таблиці */
+}
+
+body:not(.dark-mode) table th {
+  background-color: #f6f7f8; /* Світлий фон для заголовків */
+}
+
+body:not(.dark-mode) table td {
+  background-color: #fff; /* Білий фон для рядків таблиці */
+}
+
+
+body:not(.dark-mode) table th,
+body:not(.dark-mode) table td {
+  border-color: #ddd; /* Легші межі для таблиці */
+}
+
+body:not(.dark-mode) table th {
+  background-color: #f6f7f8; /* Світлий фон для заголовків */
+}
+
+body:not(.dark-mode) table td {
+  background-color: #fff; /* Білий фон для рядків таблиці */
+}
+
+
+/* Таблиця в світлому режимі */
+body:not(.dark-mode) table {
+  background-color: #fff; /* Білий фон для таблиці */
+  color: #222; /* Чорний текст */
+}
+
+body:not(.dark-mode) table th,
+body:not(.dark-mode) table td {
+  border-color: #ddd; /* Світліші межі для таблиці */
+}
+
+body:not(.dark-mode) table th {
+  background-color: #f6f7f8; /* Світлий фон для заголовків */
+}
+
+body:not(.dark-mode) table td {
+  background-color: #fff; /* Білий фон для рядків таблиці */
+}
+
+/* Стилі для випадаючого меню */
+body.dark-mode .dropdown-toggle {
+  color: var(--dark-text-color);  /* Темний текст для кнопки випадаючого меню */
+  background-color: var(--dark-bg-color);  /* Темний фон для кнопки */
+  border: 1px solid #555;  /* Темна рамка */
+}
+
+body.dark-mode .dropdown-menu {
+  background-color: var(--dark-dropdown-bg);  /* Темний фон для меню */
+  border-color: #444;  /* Темніша рамка для меню */
+}
+
+body.dark-mode .dropdown-item {
+  background-color: var(--dark-dropdown-item-bg);  /* Темний фон для елементів меню */
+  color: var(--dark-text-color);  /* Світлий текст для елементів меню */
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: var(--dark-dropdown-item-hover);  /* Світло-зелений колір при наведенні */
+  color: white;  /* Білий текст при наведенні */
+}
+
+/* Стилі для випадаючого меню в світлому режимі */
+body:not(.dark-mode) .dropdown-toggle {
+  color: var(--accent);  /* Основний колір для кнопки */
+  background-color: white;  /* Білий фон для кнопки */
+  border: 1px solid #ccc;  /* Світла рамка */
+}
+
+body:not(.dark-mode) .dropdown-menu {
+  background-color: white;  /* Білий фон для меню */
+  border-color: #ddd;  /* Світла рамка для меню */
+}
+
+body:not(.dark-mode) .dropdown-item {
+  background-color: #fff;  /* Білий фон для елементів меню */
+  color: var(--accent);  /* Колір тексту для елементів меню */
+}
+
+body:not(.dark-mode) .dropdown-item:hover {
+  background-color: #f1f1f1;  /* Легкий сірий фон при наведенні */
+  color: var(--accent);  /* Текст залишається того ж кольору при наведенні */
+}
+
+
+
+/* assets/css/style.css */
+/* assets/css/style.css */
+:root {
+  --accent: #2e7d32; /* Зелений */
+  --muted: #666;
+  --light-green: #4caf50; /* Світлий зелений */
+  --dark-green: #81c784; /* Темно-зелений для темного режиму */
+  --dark-bg-color: #333; /* Темний фон для всього сайту */
+  --dark-text-color: #e0e0e0; /* Світлий текст для темного режиму */
+  --dark-dropdown-bg: #444; /* Темний фон для випадаючого меню */
+  --dark-dropdown-item-bg: #555; /* Темніший фон для елементів меню */
+  --dark-dropdown-item-hover: #2e7d32; /* Зелений колір при наведенні на елементи меню */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #222;
+  background: #f6f7f8;
+}
+
+/* Шапка */
+.site-header {
+  background: linear-gradient(90deg, var(--accent), var(--light-green)); /* Лінійний градієнт */
+  color: white;
+  padding: 14px 0;
+}
+
+body.dark-mode .site-header {
+  background: linear-gradient(90deg, var(--light-green), var(--dark-green)); /* Зміна кольору для темного режиму */
+}
+
+/* Навігація */
+.main-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+body.dark-mode .main-nav a {
+  color: var(--dark-text-color); /* Темний текст у темному режимі */
+}
+
+body.dark-mode .main-nav a:hover {
+  color: var(--light-green);
+}
+
+/* Кнопки */
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.btn-primary:hover {
+  background: var(--light-green);
+}
+
+body.dark-mode .btn-primary {
+  background: var(--dark-green);
+}
+
+body.dark-mode .btn-primary:hover {
+  background: var(--accent);
+}
+
+/* Пошукові елементи */
+.search-form input[type="search"] {
+  border-radius: 4px;
+  padding: 6px;
+  border: 1px solid #ccc;
+}
+
+.search-form button {
+  padding: 6px 10px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+body.dark-mode .search-form input[type="search"] {
+  background-color: #444;
+  color: #fff;
+  border-color: #555;
+}
+
+body.dark-mode .search-form button {
+  background-color: var(--dark-green);
+}
+
+/* Темний режим */
+body.dark-mode {
+  background-color: var(--dark-bg-color);
+  color: var(--dark-text-color);
+}
+
+/* Кнопка випадаючого меню */
+body.dark-mode .dropdown-toggle {
+  color: var(--dark-text-color);
+  background-color: var(--dark-bg-color);
+  border: 1px solid #555;
+}
+
+/* Стилі для випадаючого меню */
+body.dark-mode .dropdown-menu {
+  background-color: var(--dark-dropdown-bg);
+}
+
+body.dark-mode .dropdown-item {
+  background-color: var(--dark-dropdown-item-bg);
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: var(--dark-dropdown-item-hover);
+  color: white;
+}
+
+/* Таблиці в темному режимі */
+body.dark-mode table {
+  background-color: #333;
+  color: #ddd;
+}
+
+body.dark-mode table th,
+body.dark-mode table td {
+  border-color: #444;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+  .profile-wrapper {
+    padding: 20px;
+  }
+
+  .profile-wrapper .form-control {
+    font-size: 14px;
+  }
+
+  .profile-actions .btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #222;
+  background: #f6f7f8;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 14px 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 56px;
+}
+
+.site-title h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.user-area a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.main-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.mini-search {
+  display: inline-block;
+  margin-left: auto;
+}
+
+.mini-search input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.mini-search button {
+  padding: 6px 8px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+.hero {
+  background: #fff;
+  padding: 30px 0;
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.blocks {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.block {
+  background: #fff;
+  padding: 18px;
+  border-radius: 6px;
+  flex: 1;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+a.disabled {
+  color: gray;
+  pointer-events: none;
+  text-decoration: none;
+}
+
+small.note {
+  color: #666;
+}
+
+/* Стилі для profile.php */
+.profile-wrapper {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.profile-wrapper h2 {
+    font-size: 24px;
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 30px;
+}
+
+.profile-wrapper .form-group label {
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.profile-wrapper .form-control {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+.profile-wrapper .form-control[disabled] {
+    background-color: #e9ecef;
+}
+
+.profile-actions {
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Стилі для кнопок в профілі */
+.profile-actions .btn {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+/* Кнопка редагування */
+.profile-actions .btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+}
+
+.profile-actions .btn-primary:hover {
+  background-color: #45a049;
+}
+
+/* Кнопка видалення */
+.profile-actions .btn-danger {
+  background-color: #d9534f;
+  color: #fff;
+  border: 1px solid #d9534f;
+}
+
+.profile-actions .btn-danger:hover {
+  background-color: #c9302c;
+}
+
+/* Кнопка для повернення назад */
+.profile-actions .btn-secondary {
+  background-color: #45a049;
+  color: #fff;  /* Текст білий */
+  border: 1px solid #6c757d;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.profile-actions .btn-secondary:hover {
+  background-color: #4e8f51;  /* Колір фону змінюється */
+  color: #fff;  /* Текст залишається білим при наведенні */
+  border-color: #545b62;  /* Колір рамки змінюється */
+}
+
+
+.profile-actions .btn-edit {
+    background-color: var(--accent);
+    color: #fff;
+    border: 1px solid var(--accent);
+}
+
+.profile-actions .btn-edit:hover {
+    background-color: #45a049;
+}
+/* Кнопка видалення профілю */
+.btn-danger {
+  background-color: #d9534f;
+  color: #fff;
+  border: 1px solid #d9534f;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.btn-danger:hover {
+  background-color: #c9302c;
+  border-color: #c12e2a;
+  color: #fff;
+}
+
+/* Кнопка для повернення назад */
+/* Стиль для кнопки .btn-secondary */
+.btn-secondary {
+  background-color: #45a049;   /* Зеленуватий фон */
+  color: #fff;                  /* Білий текст */
+  border: 1px solid #6c757d;    /* Сіра рамка */
+  padding: 10px 20px;           /* Відступи */
+  font-size: 16px;              /* Розмір шрифта */
+  border-radius: 6px;           /* Скруглені кути */
+  text-decoration: none;        /* Вимикає підкреслення */
+}
+
+/* Стиль для .btn-secondary при наведенні */
+.btn-secondary:hover {
+  background-color: #4e8f51;    /* Темніший зелений при наведенні */
+  color: #fff;                  /* Текст залишається білим */
+  border-color: #545b62;        /* Темніша рамка при наведенні */
+}
+
+/* Стилі для кнопки .btn-secondary в профілі */
+.profile-actions .btn-secondary {
+  background-color: #45a049;
+  color: #fff;
+  border: 1px solid #6c757d;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.profile-actions .btn-secondary:hover {
+  background-color: #4e8f51;
+  color: #fff;
+  border-color: #545b62;
+}
+
+
+/* Стиль для кнопки видалення профілю */
+.profile-actions .btn-delete {
+  background-color: #d9534f; /* Червоний фон */
+  color: #fff;               /* Білий текст */
+  border: 1px solid #d9534f; /* Рамка того ж кольору */
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;           /* Курсор у вигляді руки */
+  transition: background-color 0.3s, transform 0.2s; /* Плавний ефект */
+}
+
+.profile-actions .btn-delete:hover {
+  background-color: #c9302c; /* Темніший червоний при наведенні */
+  transform: scale(1.05);    /* Легке збільшення при наведенні */
+}
+
+.profile-actions .btn-delete:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(217, 83, 79, 0.4); /* Тінь при фокусі */
+}
+
+
+.profile-actions .btn-back {
+    background-color: #6c757d;
+    color: #fff;
+    border: 1px solid #6c757d;
+}
+
+.profile-actions .btn-back:hover {
+    background-color: #5a6268;
+}
+
+/* Стилі для кнопок */
+.profile-actions .btn:focus {
+    box-shadow: none;
+}
+
+.profile-wrapper p {
+    margin-top: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.profile-wrapper p a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.profile-wrapper p a:hover {
+    text-decoration: underline;
+}
+
+/* Оновлення стилів для кнопок в адаптивному вигляді */
+@media (max-width: 768px) {
+    .profile-wrapper {
+        padding: 20px;
+    }
+
+    .profile-wrapper .form-control {
+        font-size: 14px;
+    }
+
+    .profile-actions .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}
+
+
+.profile-actions .btn-edit {
+    background-color: var(--accent);
+    color: #fff;
+    border: 1px solid var(--accent);
+}
+
+.profile-actions .btn-edit:hover {
+    background-color: #45a049;
+}
+/* Кнопка видалення профілю */
+.btn-danger {
+  background-color: #d9534f;
+  color: #fff;
+  border: 1px solid #d9534f;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+.btn-danger:hover {
+  background-color: #c9302c;
+  border-color: #c12e2a;
+  color: #fff;
+}
+
+/* Кнопка для повернення назад */
+/* Кнопка для повернення назад */
+.btn-secondary {
+  background-color: #45a049;
+  color: #fff;  /* Текст білий */
+  border: 1px solid #6c757d;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  text-decoration: none;  /* Вимикає підкреслення */
+}
+
+.btn-secondary:hover {
+  background-color: #4e8f51;
+  color: #fff;  /* Текст залишається білим при наведенні */
+  border-color: #545b62;  /* Колір рамки змінюється */
+}
+
+
+/* Стиль для кнопки видалення профілю */
+.profile-actions .btn-delete {
+  background-color: #d9534f; /* Червоний фон */
+  color: #fff;               /* Білий текст */
+  border: 1px solid #d9534f; /* Рамка того ж кольору */
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;           /* Курсор у вигляді руки */
+  transition: background-color 0.3s, transform 0.2s; /* Плавний ефект */
+}
+
+.profile-actions .btn-delete:hover {
+  background-color: #c9302c; /* Темніший червоний при наведенні */
+  transform: scale(1.05);    /* Легке збільшення при наведенні */
+}
+
+.profile-actions .btn-delete:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(217, 83, 79, 0.4); /* Тінь при фокусі */
+}
+
+
+.profile-actions .btn-back {
+    background-color: #6c757d;
+    color: #fff;
+    border: 1px solid #6c757d;
+}
+
+.profile-actions .btn-back:hover {
+    background-color: #5a6268;
+}
+
+/* Стилі для кнопок */
+.profile-actions .btn:focus {
+    box-shadow: none;
+}
+
+.profile-wrapper p {
+    margin-top: 20px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.profile-wrapper p a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.profile-wrapper p a:hover {
+    text-decoration: underline;
+}
+
+/* Темний режим */
+body.dark-mode {
+  background-color: var(--dark-bg-color);
+  color: var(--dark-text-color);
+}
+
+body.dark-mode .site-header {
+  background-color: #333;
+}
+
+body.dark-mode .main-nav a {
+  color: var(--dark-text-color);
+}
+
+body.dark-mode .main-nav a:hover {
+  color: var(--accent);
+}
+
+body.dark-mode .dropdown-menu {
+  background-color: var(--dark-dropdown-bg);
+}
+
+body.dark-mode .dropdown-item {
+  background-color: var(--dark-dropdown-item-bg);
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: var(--dark-dropdown-item-hover);
+}
+
+/* Змінити стилі таблиці для темного режиму */
+body.dark-mode table {
+  background-color: #333;
+  color: #ddd;
+}
+
+body.dark-mode table th,
+body.dark-mode table td {
+  border-color: #444;
+}
+
+
+
+
+/* Оновлення стилів для кнопок в адаптивному вигляді */
+@media (max-width: 768px) {
+    .profile-wrapper {
+        padding: 20px;
+    }
+
+    .profile-wrapper .form-control {
+        font-size: 14px;
+    }
+
+    .profile-actions .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}

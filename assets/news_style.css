@@ -1,0 +1,52 @@
+/* === Новини === */
+.news-section {
+    margin-top: 40px;
+}
+
+.news-section h3 {
+    margin-bottom: 20px;
+    color: #2e7d32;
+    text-align: center;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.news-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+.news-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-card h4 {
+    padding: 12px 15px;
+    margin: 0;
+    font-size: 16px;
+    color: #1b5e20;
+}
+
+.news-card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.news-card a:hover h4 {
+    color: #56ab2f;
+}

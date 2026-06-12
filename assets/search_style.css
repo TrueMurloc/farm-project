@@ -1,0 +1,60 @@
+/* === Глобальна пошукова стрічка у навігації === */
+nav form,
+form.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+nav form input[type="search"],
+form.search-form input[type="search"] {
+    padding: 8px 10px;
+    border-radius: var(--radius);
+    border: 1px solid #ccc;
+    flex: 1;
+    min-width: 200px;
+    background: var(--card);
+    transition: all var(--transition);
+}
+
+nav form input[type="search"]:focus,
+form.search-form input[type="search"]:focus {
+    border-color: var(--green-light);
+    box-shadow: 0 0 8px rgba(86,171,47,0.4);
+    outline: none;
+}
+
+nav form button[type="submit"],
+form.search-form button[type="submit"] {
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    border: none;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-light));
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+nav form button[type="submit"]:hover,
+form.search-form button[type="submit"]:hover {
+    opacity: 0.95;
+    transform: scale(1.05);
+}
+
+/* Адаптивність для мобільних */
+@media (max-width: 480px) {
+    nav form,
+    form.search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav form input[type="search"],
+    form.search-form input[type="search"],
+    nav form button[type="submit"],
+    form.search-form button[type="submit"] {
+        width: 100%;
+    }
+}

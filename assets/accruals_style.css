@@ -1,0 +1,209 @@
+/* === Базові кольори === */
+:root {
+    --green-dark: #2e7d32;
+    --green: #1b5e20;
+    --green-light: #56ab2f;
+    --bg: #f0f4f8;
+    --card: #ffffff;
+    --text: #222;
+    --muted: #666;
+    --accent: #ff9800;        /* для акцентних кнопок, посилань */
+    --danger: #e53935;        /* для видалення / помилок */
+    --success: #43a047;       /* для успіху / підтвердження */
+    --info: #1e88e5;          /* для інформаційних блоків */
+    --hover-bg: #f5f5f5;
+    --radius: 12px;
+    --transition: 0.3s ease;
+    --shadow-light: rgba(0,0,0,0.08);
+    --shadow-medium: rgba(0,0,0,0.12);
+}
+
+/* === Базові стилі === */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all var(--transition);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* === Шапка === */
+h2 {
+    text-align: center;
+    color: var(--green-dark);
+    margin: 30px 0 15px;
+}
+
+/* === Контейнер сторінки === */
+.container, .gen-form {
+    max-width: 950px;
+    margin: 20px auto;
+    background: var(--card);
+    padding: 25px 30px;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px var(--shadow-medium);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.container:hover, .gen-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px var(--shadow-medium);
+}
+
+/* === Форми пошуку та генерації === */
+form {
+    margin-bottom: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+form input[type="text"], form select {
+    padding: 8px 10px;
+    border-radius: var(--radius);
+    border: 1px solid #ccc;
+    flex: 1;
+    min-width: 150px;
+    transition: all var(--transition);
+    background: #fff;
+}
+
+form input[type="text"]:focus,
+form select:focus {
+    border-color: var(--green-light);
+    box-shadow: 0 0 8px rgba(86,171,47,0.4);
+    outline: none;
+}
+
+form button, .btn-generate {
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    border: none;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-light));
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+form button:hover, .btn-generate:hover {
+    opacity: 0.95;
+    transform: scale(1.05);
+}
+
+/* === Генератор нарахувань === */
+.gen-form {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    display: inline-block;
+    padding: 15px 20px;
+    border-radius: var(--radius);
+}
+
+/* === Таблиця нарахувань === */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 12px;
+    background: var(--card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--shadow-light);
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    transition: background var(--transition);
+    background: #fff;
+}
+
+th {
+    background: linear-gradient(135deg, var(--green-light), var(--green-dark));
+    color: white;
+    cursor: pointer;
+}
+
+th a {
+    color: white;
+    text-decoration: none;
+}
+
+th a:hover {
+    text-decoration: underline;
+}
+
+tr:hover td {
+    background: var(--hover-bg);
+}
+
+/* === Посилання дій === */
+td a {
+    color: var(--green-dark);
+    font-weight: bold;
+    margin-right: 8px;
+    transition: all var(--transition);
+}
+
+td a:hover {
+    text-decoration: underline;
+    color: var(--green-light);
+}
+
+/* === Посилання недоступно === */
+td span {
+    color: #aaa;
+}
+
+/* === Повернутися / Додати === */
+p a {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: var(--radius);
+    background: var(--green);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all var(--transition);
+}
+
+p a:hover {
+    background: var(--green-dark);
+    transform: scale(1.05);
+}
+
+/* === Додаткові кольори кнопок === */
+.btn-success { background: var(--success); color: #fff; }
+.btn-success:hover { background: #388e3c; }
+
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover { background: #c62828; }
+
+.btn-info { background: var(--info); color: #fff; }
+.btn-info:hover { background: #1565c0; }
+
+.btn-accent { background: var(--accent); color: #fff; }
+.btn-accent:hover { background: #fb8c00; }
+
+/* === Адаптивність === */
+@media (max-width: 768px) {
+    .container, .gen-form {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    table th, table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+}
